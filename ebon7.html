@@ -23,9 +23,9 @@ a{text-decoration:none;color:inherit;}
 .auth-box button:hover{background:var(--accent-2);}
 .auth-box p{margin-top:12px;font-size:14px;color:var(--muted);}
 .auth-box a{color:var(--accent);cursor:pointer;}
-/* Hide main content initially */
+
 #mainContent{display:none;}
-/* Site Header & Sections same as previous */
+
 .site-header{background:rgba(15,15,16,0.95);padding:18px 0;position:sticky;top:0;z-index:10;}
 .header-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;}
 .logo{font-size:28px;font-weight:700;color:var(--accent);}
@@ -93,7 +93,7 @@ a{text-decoration:none;color:inherit;}
 </head>
 <body>
 
-<!-- LOGIN PAGE -->
+
 <div id="loginPage">
 <div class="auth-box">
 <h2>Welcome to Fitness Club</h2>
@@ -104,7 +104,7 @@ a{text-decoration:none;color:inherit;}
 </div>
 </div>
 
-<!-- MAIN CONTENT -->
+
 <div id="mainContent">
 
 <header class="site-header">
@@ -200,7 +200,6 @@ a{text-decoration:none;color:inherit;}
 </div>
 </div>
 
-<!-- Membership Form -->
 <div id="membershipForm">
 <h3>Membership Signup (<span id="selectedPlan"></span>)</h3>
 <form id="memForm" onsubmit="submitMembership(event)">
@@ -268,7 +267,7 @@ alert('Thank you! Your message has been received (demo).');
 document.getElementById('contactForm').reset();
 }
 
-// Membership Form
+
 function showMembershipForm(plan){
 document.getElementById('membershipForm').style.display='block';
 document.getElementById('selectedPlan').textContent = plan;
@@ -289,3 +288,4 @@ document.getElementById('membershipForm').style.display='none';
 
 </body>
 </html>
+
